@@ -498,6 +498,75 @@ body.title-page .shard-five {
   background: linear-gradient(145deg, rgba(220,230,255,0.2), rgba(140,160,190,0.035));
   animation-delay: -5s;
 }
+body.title-page .shard-six {
+  width: 42px;
+  height: 68px;
+  top: 35%;
+  left: 8%;
+  clip-path: polygon(50% 0, 100% 35%, 70% 100%, 0 65%);
+  background: linear-gradient(135deg, rgba(235,220,255,0.4), rgba(155,125,190,0.04));
+  animation-delay: -2s;
+}
+
+body.title-page .shard-seven {
+  width: 58px;
+  height: 90px;
+  top: 8%;
+  left: 48%;
+  clip-path: polygon(50% 0, 95% 25%, 100% 70%, 45% 100%, 0 40%);
+  background: linear-gradient(145deg, rgba(235,225,255,0.38), rgba(155,135,195,0.04));
+  animation-delay: -3s;
+}
+
+body.title-page .shard-eight {
+  width: 38px;
+  height: 62px;
+  bottom: 12%;
+  left: 12%;
+  clip-path: polygon(40% 0, 100% 30%, 75% 100%, 0 70%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.4), rgba(165,145,200,0.04));
+  animation-delay: -1s;
+}
+
+body.title-page .shard-nine {
+  width: 72px;
+  height: 105px;
+  top: 70%;
+  right: 10%;
+  clip-path: polygon(50% 0, 100% 40%, 65% 100%, 0 65%);
+  background: linear-gradient(145deg, rgba(220,230,255,0.4), rgba(145,160,190,0.04));
+  animation-delay: -4s;
+}
+
+body.title-page .shard-ten {
+  width: 45px;
+  height: 72px;
+  top: 8%;
+  right: 38%;
+  clip-path: polygon(50% 0, 100% 35%, 70% 100%, 0 65%);
+  background: linear-gradient(145deg, rgba(235,220,255,0.4), rgba(155,125,190,0.04));
+  animation-delay: -2.5s;
+}
+
+body.title-page .shard-eleven {
+  width: 52px;
+  height: 82px;
+  bottom: 8%;
+  right: 42%;
+  clip-path: polygon(50% 0, 95% 25%, 100% 70%, 45% 100%, 0 40%);
+  background: linear-gradient(135deg, rgba(225,220,255,0.38), rgba(145,135,195,0.04));
+  animation-delay: -3.5s;
+}
+
+body.title-page .shard-twelve {
+  width: 35px;
+  height: 58px;
+  top: 45%;
+  right: 5%;
+  clip-path: polygon(50% 0, 100% 35%, 70% 100%, 0 65%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.4), rgba(165,145,200,0.04));
+  animation-delay: -1.5s;
+}
 
 body.title-page .crystal-shard::after {
   content: "";
@@ -529,6 +598,34 @@ body.title-page .shard-four::after {
 
 body.title-page .shard-five::after {
   animation-delay: 1.8s;
+}
+
+body.title-page .shard-six::after {
+  animation-delay: 0.5s;
+}
+
+body.title-page .shard-seven::after {
+  animation-delay: 1.5s;
+}
+
+body.title-page .shard-eight::after {
+  animation-delay: 2.2s;
+}
+
+body.title-page .shard-nine::after {
+  animation-delay: 0.9s;
+}
+
+body.title-page .shard-ten::after {
+  animation-delay: 2.8s;
+}
+
+body.title-page .shard-eleven::after {
+  animation-delay: 1.8s;
+}
+
+body.title-page .shard-twelve::after {
+  animation-delay: 3s;
 }
 
 @keyframes shard-drift {
