@@ -437,3 +437,126 @@ main { flex: 1; }
     animation: none !important;
   }
 }
+
+body.title-page .crystal-shard {
+  position: absolute;
+  display: block;
+  overflow: hidden;
+  opacity: 0.42;
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  border: 1px solid rgba(235, 222, 255, 0.22);
+  animation: shard-drift 7s ease-in-out infinite alternate;
+}
+
+body.title-page .shard-one {
+  width: 105px;
+  height: 165px;
+  top: 18%;
+  left: 13%;
+  clip-path: polygon(50% 0, 92% 22%, 100% 67%, 57% 100%, 8% 74%, 0 27%);
+  background: linear-gradient(145deg, rgba(235,215,255,0.22), rgba(155,125,190,0.04));
+  animation-delay: -2s;
+}
+
+body.title-page .shard-two {
+  width: 135px;
+  height: 190px;
+  top: 15%;
+  right: 16%;
+  clip-path: polygon(47% 0, 100% 35%, 77% 88%, 34% 100%, 0 40%);
+  background: linear-gradient(125deg, rgba(225,225,255,0.2), rgba(150,160,190,0.035));
+  animation-delay: -4s;
+}
+
+body.title-page .shard-three {
+  width: 85px;
+  height: 135px;
+  bottom: 15%;
+  left: 38%;
+  clip-path: polygon(25% 0, 100% 28%, 73% 100%, 0 76%);
+  background: linear-gradient(145deg, rgba(220,200,255,0.2), rgba(160,135,195,0.035));
+  animation-delay: -1s;
+}
+
+body.title-page .shard-four {
+  width: 75px;
+  height: 115px;
+  top: 52%;
+  left: 58%;
+  clip-path: polygon(50% 0, 100% 45%, 65% 100%, 0 62%);
+  background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(175,160,215,0.035));
+  animation-delay: -3s;
+}
+
+body.title-page .shard-five {
+  width: 100px;
+  height: 145px;
+  right: 25%;
+  bottom: 19%;
+  clip-path: polygon(50% 0, 100% 32%, 72% 100%, 0 76%, 14% 24%);
+  background: linear-gradient(145deg, rgba(220,230,255,0.2), rgba(140,160,190,0.035));
+  animation-delay: -5s;
+}
+
+body.title-page .crystal-shard::after {
+  content: "";
+  position: absolute;
+  inset: -60%;
+  background: linear-gradient(
+    110deg,
+    transparent 40%,
+    rgba(255,255,255,0.05) 45%,
+    rgba(255,255,255,0.8) 50%,
+    rgba(220,205,255,0.3) 54%,
+    transparent 62%
+  );
+  transform: translateX(-120%) rotate(24deg);
+  animation: shard-glimmer 2.8s ease-in-out infinite;
+}
+
+body.title-page .shard-two::after {
+  animation-delay: 0.7s;
+}
+
+body.title-page .shard-three::after {
+  animation-delay: 1.3s;
+}
+
+body.title-page .shard-four::after {
+  animation-delay: 0.4s;
+}
+
+body.title-page .shard-five::after {
+  animation-delay: 1.8s;
+}
+
+@keyframes shard-drift {
+  0% {
+    transform: translate(0, 0) rotate(-5deg);
+  }
+  100% {
+    transform: translate(12px, -18px) rotate(6deg);
+  }
+}
+
+@keyframes shard-glimmer {
+  0%, 15% {
+    transform: translateX(-120%) rotate(24deg);
+    opacity: 0;
+  }
+  35% {
+    opacity: 1;
+  }
+  65%, 100% {
+    transform: translateX(120%) rotate(24deg);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body.title-page .crystal-shard,
+  body.title-page .crystal-shard::after {
+    animation: none;
+  }
+}
