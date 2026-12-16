@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Choose a dedicated Nexus Trivia category and test your knowledge.">
+  <title>Nexus Trivia | Choose a category</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="Nexus Trivia home">
+        <span class="brand-mark" aria-hidden="true">N</span>
+        <span class="brand-copy"><strong>NEXUS</strong><small>TRIVIA SYSTEM</small></span>
+      </a>
+      <div class="topbar-status"><span class="status-dot"></span> SYSTEM ONLINE</div>
+    </header>
+    <main class="home-main">
+      <section class="home-hero">
+        <p class="eyebrow"><span class="eyebrow-line"></span> KNOWLEDGE INTERFACE / 001</p>
+        <h1>Think fast.<br><span>Know more.</span></h1>
+        <p class="hero-description">Choose your subject and enter a dedicated trivia zone. Each category has its own question bank, difficulty settings, and quiz session.</p>
+        <div class="hero-tags"><span>NO ACCOUNT NEEDED</span><span>FIVE DEDICATED CATEGORIES</span><span>INSTANT RESULTS</span></div>
+      </section>
+      <section class="category-section" aria-labelledby="category-heading">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECT YOUR ZONE</p><h2 id="category-heading">Choose a category</h2></div>
+          <span class="category-total">05 ZONES</span>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="categories/general.html"><span class="category-index">01 / CATEGORY</span><span class="category-symbol">✳</span><h3>General Knowledge</h3><p>A little bit of everything, from everyday facts to wider knowledge.</p><span class="category-card-footer"><span>9 QUESTIONS</span><span>OPEN ZONE ↗</span></span></a>
+          <a class="category-card" href="categories/science.html"><span class="category-index">02 / CATEGORY</span><span class="category-symbol">⚛</span><h3>Science</h3><p>Explore scientific ideas, the natural world, and how things work.</p><span class="category-card-footer"><span>9 QUESTIONS</span><span>OPEN ZONE ↗</span></span></a>
+          <a class="category-card" href="categories/geography.html"><span class="category-index">03 / CATEGORY</span><span class="category-symbol">◎</span><h3>Geography</h3><p>Test your knowledge of countries, places, maps, and landscapes.</p><span class="category-card-footer"><span>9 QUESTIONS</span><span>OPEN ZONE ↗</span></span></a>
+          <a class="category-card" href="categories/history.html"><span class="category-index">04 / CATEGORY</span><span class="category-symbol">⌛</span><h3>History</h3><p>Travel through events, civilizations, and moments from the past.</p><span class="category-card-footer"><span>9 QUESTIONS</span><span>OPEN ZONE ↗</span></span></a>
+          <a class="category-card" href="categories/technology.html"><span class="category-index">05 / CATEGORY</span><span class="category-symbol">⌘</span><h3>Technology</h3><p>Decode computers, networks, digital systems, and innovation.</p><span class="category-card-footer"><span>9 QUESTIONS</span><span>OPEN ZONE ↗</span></span></a>
+        </div>
+        <p class="home-note">Select a zone to configure your challenge. More questions can be added to each category independently.</p>
+      </section>
+    </main>
+    <footer class="site-footer"><span>© <span id="current-year">2026</span> NEXUS TRIVIA</span><span>BUILT FOR THE CURIOUS <span class="footer-star">✦</span></span></footer>
+  </div>
+  <script>document.getElementById('current-year').textContent = String(new Date().getFullYear());</script>
+</body>
+</html>

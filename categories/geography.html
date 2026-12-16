@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b18">
+  <meta name="description" content="Play the dedicated Geography trivia category on Nexus Trivia.">
+  <title>Nexus Trivia | Geography</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../questions/geography.js" defer></script>
+  <script src="../category.js" defer></script>
+</head>
+<body data-category="geography" data-category-title="Geography">
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="../index.html" aria-label="Nexus Trivia home"><span class="brand-mark" aria-hidden="true">N</span><span class="brand-copy"><strong>NEXUS</strong><small>TRIVIA SYSTEM</small></span></a>
+      <div class="topbar-status"><span class="status-dot"></span> SYSTEM ONLINE</div>
+    </header>
+    <main>
+      <section class="screen setup-screen" id="setup-screen" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> DEDICATED CATEGORY / 003</p>
+          <h1 id="hero-title">Geography<br><span>Challenge.</span></h1>
+          <p class="hero-description">Explore countries, places, landscapes, maps, and the physical world.</p>
+          <div class="hero-tags"><span>PRIVATE QUESTION BANK</span><span>NO ACCOUNT NEEDED</span><span>RANDOMIZED QUESTIONS</span></div>
+          <a class="back-link" href="../index.html">← Back to all categories</a>
+        </div>
+        <div class="setup-card panel">
+          <div class="panel-heading"><div><p class="eyebrow">CONFIGURATION</p><h2>Set your challenge</h2></div><span class="system-icon" aria-hidden="true">✳</span></div>
+          <form id="setup-form">
+            <label class="field-label" for="difficulty-select">Difficulty</label>
+            <select id="difficulty-select" class="field-control"><option value="all">Mixed difficulty</option><option value="easy">Easy</option><option value="medium">Medium</option><option value="hard">Hard</option></select>
+            <div class="field-row">
+              <div><label class="field-label" for="question-count">Questions</label><select id="question-count" class="field-control"></select></div>
+              <div><label class="field-label" for="timer-select">Time per question</label><select id="timer-select" class="field-control"><option value="0">No timer</option><option value="15" selected>15 seconds</option><option value="30">30 seconds</option><option value="45">45 seconds</option></select></div>
+            </div>
+            <p class="availability" id="availability-text" aria-live="polite">Loading questions...</p>
+            <button class="button button-primary button-wide" id="start-button" type="submit">Initialize quiz <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="setup-card-footer"><span>✦</span> This category has its own question bank.</div>
+        </div>
+      </section>
+      <section class="screen quiz-screen hidden" id="quiz-screen" aria-labelledby="question-text">
+        <div class="quiz-heading"><div><p class="eyebrow">LIVE SESSION / GEOGRAPHY</p><h2>Trivia sequence</h2></div><button class="text-button" id="quit-button" type="button">Exit session <span aria-hidden="true">×</span></button></div>
+        <div class="session-panel panel">
+          <div class="session-meta"><span id="question-counter">QUESTION 01 / 05</span><span class="timer-chip" id="timer-chip"><span class="timer-indicator"></span><span id="timer-text">00:15</span></span></div>
+          <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
+          <div class="question-meta"><span class="question-tag" id="question-category">GEOGRAPHY</span><span class="question-tag question-tag-muted" id="question-details">EASY · MULTIPLE CHOICE</span></div>
+          <h3 id="question-text" tabindex="-1">Question text will appear here.</h3>
+          <div class="choices-grid" id="choices" aria-label="Answer choices"></div>
+          <div class="feedback-box hidden" id="feedback-box" role="status" aria-live="polite"></div>
+          <div class="question-actions"><span class="selection-hint" id="selection-hint">Select one answer to continue.</span><button class="button button-primary" id="answer-button" type="button" disabled>Lock answer <span aria-hidden="true">→</span></button></div>
+        </div>
+        <p class="session-note">ONE QUESTION AT A TIME <span>•</span> TRUST YOUR INSTINCTS</p>
+      </section>
+      <section class="screen result-screen hidden" id="result-screen" aria-labelledby="result-title">
+        <div class="result-panel panel">
+          <p class="eyebrow">SESSION COMPLETE / GEOGRAPHY</p><div class="result-orb" aria-hidden="true"><span>✦</span></div><h2 id="result-title">Sequence complete.</h2><p class="result-subtitle" id="result-subtitle">Your results are ready.</p>
+          <div class="score-display" id="score-display">0<span>/5</span></div>
+          <div class="result-stats"><div><strong id="accuracy-stat">0%</strong><span>ACCURACY</span></div><div><strong id="correct-stat">0</strong><span>CORRECT</span></div><div><strong id="time-stat">00:00</strong><span>TIME USED</span></div></div>
+          <div class="result-actions"><button class="button button-primary" id="play-again-button" type="button">Run it again <span aria-hidden="true">↻</span></button><button class="button button-secondary" id="review-button" type="button">Review answers</button></div>
+          <div class="review-list hidden" id="review-list" aria-label="Answer review"></div>
+          <button class="text-button return-button" id="home-button" type="button">← Return to category setup</button>
+          <a class="back-link result-home-link" href="../index.html">Return to all categories</a>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer"><span>© <span id="current-year"></span> NEXUS TRIVIA</span><span>BUILT FOR THE CURIOUS <span class="footer-star">✦</span></span></footer>
+  </div>
+</body>
+</html>
