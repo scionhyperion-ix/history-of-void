@@ -231,168 +231,203 @@ main { flex: 1; }
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  background: #100d16;
+  min-height: 100vh;
+  background: #100d17;
 }
 
 .title-screen > :not(.crystal-background) {
   position: relative;
-  z-index: 1;
+  z-index: 2;
 }
 
 .crystal-background {
   position: absolute;
   inset: 0;
+  width: 100vw;
+  left: 50%;
+  transform: translateX(-50%);
   z-index: 0;
   overflow: hidden;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at 20% 20%, rgba(121, 91, 148, 0.2), transparent 55%),
-    radial-gradient(ellipse at 80% 75%, rgba(115, 139, 157, 0.16), transparent 50%),
-    #100d16;
+    radial-gradient(ellipse at 18% 28%, rgba(139, 105, 164, 0.25), transparent 48%),
+    radial-gradient(ellipse at 82% 72%, rgba(112, 130, 158, 0.18), transparent 48%),
+    linear-gradient(135deg, #191321, #100e19 55%, #10131e);
 }
 
 .crystal-background::before {
   content: "";
   position: absolute;
-  inset: -50%;
+  inset: -40%;
   background:
-    linear-gradient(125deg, transparent 35%, rgba(255,255,255,0.06) 45%, transparent 55%),
-    linear-gradient(35deg, transparent 40%, rgba(195,170,225,0.07) 50%, transparent 60%);
-  background-size: 180% 180%;
-  animation: crystal-shimmer 16s ease-in-out infinite alternate;
+    linear-gradient(115deg, transparent 46%, rgba(255,255,255,0.045) 49%, transparent 52%),
+    linear-gradient(35deg, transparent 46%, rgba(211,195,235,0.035) 49%, transparent 52%);
+  background-size: 260px 260px, 340px 340px;
+  animation: crystal-light 24s linear infinite;
 }
 
 .crystal-background::after {
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(115deg, rgba(12,9,16,0.1), transparent 45%, rgba(12,9,16,0.35));
+  background: radial-gradient(ellipse at center, transparent 35%, rgba(7, 6, 13, 0.48) 100%);
 }
 
 .crystal-shard {
   position: absolute;
   display: block;
-  backdrop-filter: blur(2px);
-  -webkit-backdrop-filter: blur(2px);
   opacity: 0.55;
-  filter: drop-shadow(0 0 18px rgba(208, 183, 232, 0.12));
+  backdrop-filter: blur(1px);
+  -webkit-backdrop-filter: blur(1px);
+  filter: drop-shadow(0 8px 24px rgba(188, 165, 221, 0.12));
 }
 
 .shard-one {
-  width: 38vw;
-  height: 75vh;
-  top: -15%;
-  left: -8%;
-  background: linear-gradient(145deg, rgba(218,195,245,0.17), rgba(112,91,140,0.02) 65%);
-  clip-path: polygon(48% 0, 100% 35%, 72% 100%, 15% 78%, 0 25%);
-  animation: crystal-float-one 18s ease-in-out infinite alternate;
+  width: 260px;
+  height: 390px;
+  top: 8%;
+  left: 9%;
+  clip-path: polygon(48% 0, 86% 18%, 100% 63%, 62% 100%, 12% 77%, 0 28%);
+  background: linear-gradient(135deg, rgba(231, 214, 255, 0.24), rgba(155, 126, 190, 0.025) 52%, rgba(216, 206, 239, 0.12));
+  animation: crystal-float-a 19s ease-in-out infinite alternate;
 }
 
 .shard-two {
-  width: 35vw;
-  height: 80vh;
-  top: -20%;
-  right: -8%;
-  background: linear-gradient(225deg, rgba(226,222,255,0.14), rgba(125,111,157,0.02));
-  clip-path: polygon(45% 0, 100% 20%, 82% 85%, 25% 100%, 0 40%);
-  animation: crystal-float-two 22s ease-in-out infinite alternate;
+  width: 300px;
+  height: 430px;
+  top: 12%;
+  right: 12%;
+  clip-path: polygon(50% 0, 100% 36%, 78% 87%, 35% 100%, 0 43%);
+  background: linear-gradient(155deg, rgba(232, 228, 255, 0.2), rgba(145, 160, 190, 0.025) 58%, rgba(255, 255, 255, 0.09));
+  animation: crystal-float-b 23s ease-in-out infinite alternate;
 }
 
 .shard-three {
-  width: 42vw;
-  height: 55vh;
-  bottom: -25%;
-  left: 25%;
-  background: linear-gradient(45deg, rgba(198,177,226,0.12), rgba(255,255,255,0.025));
-  clip-path: polygon(20% 0, 100% 25%, 75% 100%, 0 75%);
-  animation: crystal-float-three 20s ease-in-out infinite alternate;
+  width: 230px;
+  height: 340px;
+  bottom: -8%;
+  left: 37%;
+  clip-path: polygon(20% 0, 100% 28%, 76% 100%, 0 76%);
+  background: linear-gradient(40deg, rgba(192, 172, 225, 0.15), rgba(255, 255, 255, 0.025) 52%, rgba(222, 212, 246, 0.1));
+  animation: crystal-float-c 21s ease-in-out infinite alternate;
 }
 
 .shard-four {
-  width: 25vw;
-  height: 65vh;
-  top: 15%;
-  left: 42%;
-  background: linear-gradient(155deg, rgba(255,255,255,0.1), rgba(177,150,213,0.025));
-  clip-path: polygon(50% 0, 100% 50%, 50% 100%, 0 45%);
-  animation: crystal-float-one 25s ease-in-out infinite alternate-reverse;
+  width: 170px;
+  height: 260px;
+  top: 42%;
+  left: 51%;
+  clip-path: polygon(50% 0, 100% 44%, 65% 100%, 0 62%);
+  background: linear-gradient(130deg, rgba(255,255,255,0.18), rgba(173, 145, 206, 0.035) 60%, rgba(255,255,255,0.08));
+  animation: crystal-float-a 25s ease-in-out infinite alternate-reverse;
 }
 
 .shard-five {
-  width: 30vw;
-  height: 45vh;
-  bottom: -10%;
-  right: 5%;
-  background: linear-gradient(35deg, rgba(185,205,225,0.11), rgba(255,255,255,0.015));
-  clip-path: polygon(50% 0, 100% 30%, 70% 100%, 0 80%, 15% 25%);
-  animation: crystal-float-two 17s ease-in-out infinite alternate-reverse;
+  width: 190px;
+  height: 290px;
+  right: 29%;
+  bottom: 8%;
+  clip-path: polygon(50% 0, 100% 32%, 72% 100%, 0 76%, 14% 24%);
+  background: linear-gradient(145deg, rgba(226, 219, 250, 0.16), rgba(139, 157, 187, 0.02) 60%, rgba(255,255,255,0.08));
+  animation: crystal-float-b 18s ease-in-out infinite alternate-reverse;
 }
 
 .crystal-glow {
   position: absolute;
-  width: 35vw;
-  height: 35vw;
+  width: 360px;
+  height: 360px;
   border-radius: 50%;
-  filter: blur(90px);
+  filter: blur(100px);
   opacity: 0.2;
-  animation: crystal-glow-move 14s ease-in-out infinite alternate;
+  animation: glow-drift 16s ease-in-out infinite alternate;
 }
 
 .glow-one {
-  top: 5%;
-  left: 10%;
-  background: #b59ad7;
+  top: 8%;
+  left: 12%;
+  background: #a987c7;
 }
 
 .glow-two {
-  right: 5%;
+  right: 10%;
   bottom: 0;
-  background: #8ca7c8;
-  animation-delay: -7s;
+  background: #819bbd;
+  animation-delay: -8s;
 }
 
-@keyframes crystal-shimmer {
+@keyframes crystal-light {
   from {
-    background-position: 0% 0%;
+    transform: translate3d(-3%, -2%, 0) rotate(0deg);
   }
   to {
-    background-position: 100% 100%;
-  }
-}
-
-@keyframes crystal-float-one {
-  from {
-    transform: translate3d(-2%, -2%, 0) rotate(-5deg);
-  }
-  to {
-    transform: translate3d(4%, 5%, 0) rotate(7deg);
+    transform: translate3d(3%, 2%, 0) rotate(8deg);
   }
 }
 
-@keyframes crystal-float-two {
+@keyframes crystal-float-a {
   from {
-    transform: translate3d(3%, 2%, 0) rotate(6deg);
+    transform: translate3d(0, 0, 0) rotate(-5deg);
   }
   to {
-    transform: translate3d(-4%, -5%, 0) rotate(-8deg);
+    transform: translate3d(12px, -22px, 0) rotate(5deg);
   }
 }
 
-@keyframes crystal-float-three {
+@keyframes crystal-float-b {
   from {
-    transform: translate3d(0, 3%, 0) rotate(-4deg);
+    transform: translate3d(0, 0, 0) rotate(5deg);
   }
   to {
-    transform: translate3d(3%, -4%, 0) rotate(5deg);
+    transform: translate3d(-17px, 20px, 0) rotate(-5deg);
   }
 }
 
-@keyframes crystal-glow-move {
+@keyframes crystal-float-c {
   from {
-    transform: translate(-8%, -5%) scale(0.9);
+    transform: translate3d(0, 0, 0) rotate(-3deg);
   }
   to {
-    transform: translate(12%, 10%) scale(1.2);
+    transform: translate3d(14px, -16px, 0) rotate(4deg);
+  }
+}
+
+@keyframes glow-drift {
+  from {
+    transform: translate(-12px, -10px) scale(0.9);
+  }
+  to {
+    transform: translate(22px, 18px) scale(1.15);
+  }
+}
+
+@media (max-width: 700px) {
+  .crystal-shard {
+    transform-origin: center;
+  }
+
+  .shard-one {
+    left: -15%;
+  }
+
+  .shard-two {
+    right: -20%;
+  }
+
+  .shard-three {
+    left: 15%;
+  }
+
+  .shard-four {
+    left: 65%;
+  }
+
+  .shard-five {
+    right: 5%;
+  }
+
+  .crystal-glow {
+    width: 240px;
+    height: 240px;
   }
 }
 
